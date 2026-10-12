@@ -17,10 +17,7 @@
 <a href="https://instagram.com/abdullah.moiz.3158" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="abdullah.moiz.3158" height="30" width="40" /></a>
 </p>
 
+![GitHub Stats Card](https://ghstats.dev/api/card?username=abdullah-moiz&theme=light)
 
-
-
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=abdullah-moiz&show_icons=true&locale=en" alt="abdullah-moiz" /></p>
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=abdullah-moiz&" alt="abdullah-moiz" /></p>
