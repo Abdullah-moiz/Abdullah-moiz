@@ -5,6 +5,8 @@
 
 
 - 👨‍💻 All of my projects are available at My Github
+- Building Saytrim.com , An agentic Video editor
+- Saytrim (https://saytrim.com): an AI video editor for talking videos. Edit by typing, cut ums and pauses, add captions, and export 9:16, 1:1 and 16:9 versions.
 
 - 💬 Ask me about **AI, RAG , LANGCHAIN , LLMs , REACT , NEXT , NODE.js , Typescript , Microservices , EKS , K8s**
 
